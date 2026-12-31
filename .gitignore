@@ -1,0 +1,9 @@
+node_modules/
+werkzeug/bilder/
+.DS_Store
+stand-*.json*
+runden/
+partie*.json
+.claude/
+CLAUDE.md
+archiv/
